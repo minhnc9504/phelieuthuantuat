@@ -49,6 +49,10 @@ button, input, select, textarea { font: inherit; }
 .site-nav a { color: #eef0fa; font-size: .875rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
 .site-nav a:hover, .site-nav a[aria-current] { color: #ffbf9f; text-decoration: underline; text-underline-offset: 7px; }
 .menu-toggle { display: none; padding: 8px 14px; border: 1px solid #838baa; border-radius: 7px; background: transparent; color: #fff; cursor: pointer; }
+.header-call { gap: 6px; padding-inline: 12px; white-space: nowrap; }
+.contact-icon-library { position: absolute; overflow: hidden; }
+.contact-icon { display: block; flex: 0 0 16px; width: 16px; height: 16px; }
+.zalo-icon { object-fit: contain; border-radius: 4px; }
 
 .hero { position: relative; isolation: isolate; background: #1b223b; color: #fff; text-align: center; }
 .hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 47%; z-index: -2; }
@@ -115,6 +119,7 @@ button, input, select, textarea { font: inherit; }
 .contact-info { padding: 21px; border: 1px solid var(--line); border-radius: 12px; background: var(--light); }
 .contact-info h3 { color: var(--navy); font-size: 1.2rem; }
 .contact-info p { margin-top: 7px; }
+.contact-info .button { gap: 6px; padding-inline: 12px; }
 .contact-info > .button { margin-top: 16px; }
 .contact-tip { margin-block: 18px; padding-top: 17px; border-top: 1px solid var(--line); }
 .form-panel { min-width: 0; padding: clamp(16px, 3vw, 30px); border: 1px solid #cbd4e3; border-radius: 15px; background: #fff; box-shadow: 0 8px 26px #1f254413; }
@@ -137,14 +142,16 @@ legend { margin-bottom: 8px; padding: 0; color: var(--navy); font-size: 1.25rem;
 
 .site-footer { background: var(--navy); color: #fff; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-block: 23px; }
+.footer-contact { min-width: 0; display: grid; gap: 4px; color: #ffd29d; }
+.footer-contact-row { display: inline-flex; align-items: center; gap: 8px; }
 .footer-contact p { color: #dde1f0; }
-.footer-contact a { color: #ffd29d; font-weight: 700; }
+.footer-contact a { font-weight: 700; }
 .site-footer .button-outline { border-color: #a9b0ca; color: #fff; }
 .site-footer .button-outline:hover { background: #353d60; }
 
 .quick-contact { display: none; }
-.has-js .quick-contact { display: grid; position: fixed; z-index: 5; right: 17px; bottom: 20px; width: 105px; padding: 3px 6px; border: 1px solid #3a4369; border-radius: 10px; background: var(--navy); color: #fff; box-shadow: 0 6px 18px #1f25442e; }
-.quick-contact a { display: grid; place-items: center; min-height: 36px; padding: 3px; color: inherit; font-size: .875rem; font-weight: 700; text-decoration: none; }
+.has-js .quick-contact { display: grid; position: fixed; z-index: 5; right: 17px; bottom: 20px; width: 105px; padding: 3px 4px; border: 1px solid #3a4369; border-radius: 10px; background: var(--navy); color: #fff; box-shadow: 0 6px 18px #1f25442e; }
+.quick-contact a { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 36px; padding: 3px 2px; color: inherit; font-size: .8125rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .quick-contact a + a { border-top: 1px solid #596283; }
 .quick-contact a:first-child { color: #ffb391; }
 .quick-contact a:hover { text-decoration: underline; }
